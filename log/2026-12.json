@@ -43,6 +43,25 @@
      "to": 41
     }
    ]
+  },
+  {
+   "id": "mxyoenycfvznmhw2",
+   "ts": "2026-12-22T12:24:32.196Z",
+   "who": "hybro-stock-data",
+   "type": "add",
+   "note": "20.12.2026",
+   "items": [
+    {
+     "name": "Тримач HYBRO MS 450",
+     "from": 36,
+     "to": 97
+    },
+    {
+     "name": "Тримач HYBRO MB 450",
+     "from": 0,
+     "to": 36
+    }
+   ]
   }
  ]
 }
