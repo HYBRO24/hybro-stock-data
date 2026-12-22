@@ -90,6 +90,25 @@
      "to": 48
     }
    ]
+  },
+  {
+   "id": "mxyp5tun3j598sdd",
+   "ts": "2026-12-22T12:45:39.551Z",
+   "who": "hybro-stock-data",
+   "type": "add",
+   "note": "20.12.2026",
+   "items": [
+    {
+     "name": "HYBRID 375 W",
+     "from": 0,
+     "to": 5
+    },
+    {
+     "name": "HYBRID 375 B",
+     "from": 0,
+     "to": 12
+    }
+   ]
   }
  ]
 }
