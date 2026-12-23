@@ -137,6 +137,20 @@
      "to": 2
     }
    ]
+  },
+  {
+   "id": "my0b1037xmhkctfu",
+   "ts": "2026-12-23T15:45:32.087Z",
+   "who": "hybro-stock-data",
+   "type": "add",
+   "note": "22.12.2026",
+   "items": [
+    {
+     "name": "HYBRO 2M W",
+     "from": 0,
+     "to": 10
+    }
+   ]
   }
  ]
 }
