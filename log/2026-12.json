@@ -123,6 +123,20 @@
      "to": 2
     }
    ]
+  },
+  {
+   "id": "mxzu0a61nrhr76zf",
+   "ts": "2026-12-23T07:49:05.017Z",
+   "who": "hybro-stock-data",
+   "type": "add",
+   "note": "20.12.2026",
+   "items": [
+    {
+     "name": "HYBRO S 3M G",
+     "from": 0,
+     "to": 2
+    }
+   ]
   }
  ]
 }
